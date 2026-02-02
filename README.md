@@ -1,2 +1,21 @@
-# complexite-godel-incompletude
-Présentation en complexité sur le Théorème d’Incomplétude de Gödel : explication, intuition, limites de la démonstration.
+# Théorème d'Incomplétude de Gödel — Projet Complexité
+
+Ce dépôt contient mon travail de présentation réalisé dans le cadre du module **Complexité** (Master 2 AMIS, UVSQ).
+
+## Objectif
+Présenter le **Théorème d'Incomplétude de Gödel**, en expliquant :
+- le contexte logique/mathématique
+- l’idée générale du résultat
+- les implications en informatique théorique et en complexité
+
+
+## Sujet
+**Le Théorème d'Incomplétude de Gödel**  
+(Présentation construite à partir de plusieurs ressources et articles de vulgarisation/enseignement.)
+
+## Compétences mobilisées
+- logique mathématique
+- raisonnement formel
+- synthèse d’informations
+- présentation et vulgarisation
+
