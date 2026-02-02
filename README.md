@@ -8,6 +8,10 @@ Présenter le **Théorème d'Incomplétude de Gödel**, en expliquant :
 - l’idée générale du résultat
 - les implications en informatique théorique et en complexité
 
+## Contenu du dépôt
+- `Presentation/` : support de présentation (PPTX)
+- `Notes/` : notes complémentaires
+- `Sources/` : cours complémentaires
 
 ## Sujet
 **Le Théorème d'Incomplétude de Gödel**  
